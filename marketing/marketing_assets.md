@@ -1,4 +1,4 @@
-# Marketing Content Drop (2026-12-08T17:53:18.976260+00:00)
+# Marketing Content Drop (2026-12-09T03:27:26.852879+00:00)
 
 Hook → Insight → CTA (link in bio)
 
