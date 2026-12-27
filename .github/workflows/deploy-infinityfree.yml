@@ -20,7 +20,7 @@ jobs:
       FOCUS_APP_URL: https://thefocuscorp.com
       FOCUS_APP_PATHS: /,/booking.html,/services.html,/products.html,/ebooks/index.html,/rlcsolutions/,/focusrecords/,/waldenauto/,/WaldensTimberCarryingConstruction/
       FOCUS_REQUIRE_ALL_PATHS: "1"
-            INFINITYFREE_STRICT: "1"
+      INFINITYFREE_STRICT: "1"
       INFINITYFREE_FTP_HOST: ${{ secrets.INFINITYFREE_FOCUS_FTP_SERVER }}
       INFINITYFREE_FTP_USER: ${{ secrets.INFINITYFREE_FOCUS_FTP_USERNAME }}
       INFINITYFREE_FTP_PASS: ${{ secrets.INFINITYFREE_FOCUS_FTP_PASSWORD }}
