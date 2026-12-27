@@ -1,5 +1,5 @@
 ﻿#!/usr/bin/env python3
-"""Deploy a local static bundle to InfinityFree over FTP.
+"""Deploy a local static bundle to InfinityFree over explicit TLS-protected FTP.
 
 Required env vars:
 - INFINITYFREE_FTP_HOST
@@ -31,7 +31,6 @@ DEFAULT_REMOTE_DIR_CANDIDATES = [
 ]
 DEFAULT_LOGIN_RETRIES = 3
 DEFAULT_LOGIN_RETRY_DELAY = 2.0
-FALLBACK_DNS_SERVERS = ["8.8.8.8", "1.1.1.1"]
 
 
 def _parse_remote_dir_candidates(raw: str | None) -> list[str]:
